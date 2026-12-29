@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiệm chè Cô Đàm - Đặt chè</title>
+<meta name="description" content="Đặt chè truyền thống Cô Đàm. Size M 10k, size L 15k. Miễn phí giao hàng khu VSIP và phường Trương Quang Trọng.">
+<meta name="theme-color" content="#b8432f">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍧</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Pacifico&family=Playfair+Display:wght@800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="dau">
+    <div class="chu">
+      <p class="tiem">tiệm chè</p>
+      <h1>Cô Đàm</h1>
+      <p class="gia">Chè truyền thống.</p>
+      <p class="ship">Miễn phí giao khu VSIP (đơn từ 100k) và quanh phường Trương Quang Trọng.</p>
+    </div>
+    <div class="vom">
+      <img src="anh/bap.webp" alt="Chè bắp" width="956" height="693">
+      <img src="anh/thap-cam.webp" alt="Chè thập cẩm" width="956" height="693">
+      <img src="anh/troi-nuoc.webp" alt="Chè trôi nước" width="956" height="693">
+    </div>
+  </div>
+</header>
+<nav class="muc" aria-label="Các nhóm món"><div id="muc"></div></nav>
+<main>
+  <div id="menu"></div>
+
+  <form id="don" novalidate>
+    <h2>Đơn của bạn</h2>
+    <p id="trong">Chưa có món nào. Bấm vào size ở menu để thêm món.</p>
+    <ul id="gio"></ul>
+    <p id="tong" hidden><span>Tổng cộng</span><strong></strong></p>
+
+    <fieldset id="nhan">
+      <legend>Nhận chè ở đâu?</legend>
+    </fieldset>
+
+    <label for="ten">Tên của bạn</label>
+    <input id="ten" name="ten" autocomplete="name" maxlength="60">
+
+    <label for="sdt">Số điện thoại</label>
+    <input id="sdt" name="sdt" type="tel" inputmode="tel" autocomplete="tel" maxlength="20">
+
+    <div id="o-dia-chi" hidden>
+      <label for="diaChi">Địa chỉ giao</label>
+      <input id="diaChi" name="diaChi" autocomplete="street-address" maxlength="200" placeholder="Số nhà, đường, hoặc tên công ty và cổng">
+    </div>
+
+    <label for="gioNhan">Giờ muốn nhận <small>(không bắt buộc)</small></label>
+    <input id="gioNhan" name="gioNhan" maxlength="60" placeholder="Ví dụ: 15h30 hôm nay">
+
+    <label for="ghiChu">Ghi chú <small>(không bắt buộc)</small></label>
+    <textarea id="ghiChu" name="ghiChu" rows="2" maxlength="300" placeholder="Ví dụ: ít ngọt, để riêng đá"></textarea>
+
+    <div class="bay" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
+
+    <p id="loi" role="alert" hidden></p>
+    <button id="gui" class="chinh">Gửi đơn</button>
+    <p class="nho">Trả tiền khi nhận chè. Tiệm sẽ liên hệ để xác nhận đơn.</p>
+  </form>
+
+  <section id="ket-qua" tabindex="-1" hidden></section>
+</main>
+
+<p class="cung">Nhận nấu chè xôi cúng Rằm, Mùng 1. <a href="tel:0935322408">Gọi 093 532 2408</a></p>
+
+<footer>
+  <p class="so"><a href="tel:0935322408">093 532 2408</a><a href="https://zalo.me/0964225309">096 422 5309 (Zalo)</a></p>
+  <p><b>Chi nhánh 1 (buổi sáng):</b> Chợ Hàng Rượu, quán Cô Đàm</p>
+  <p><b>Chi nhánh 2 (14h – 19h mỗi ngày):</b> 394 Nguyễn Văn Linh, sát Điện Máy Xanh</p>
+</footer>
+
+<a id="thanh" href="#don" hidden><span></span><strong>Xem đơn</strong></a>
+<script type="module" src="app.js"></script>
+</body>
+</html>
